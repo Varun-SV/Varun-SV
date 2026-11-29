@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Help others and give something back."**  — *Arnold Schwarzenegger*
+**"Better late than never."**  — *Spencer Johnson*
 <!--QUOTE_END-->
