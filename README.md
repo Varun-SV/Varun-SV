@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Better late than never."**  — *Spencer Johnson*
+**"No matter how tall the mountain is, it cannot block the sun."**  — *Chinese Proverb*
 <!--QUOTE_END-->
