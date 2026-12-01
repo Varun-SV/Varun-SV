@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"No matter how tall the mountain is, it cannot block the sun."**  — *Chinese Proverb*
+**"Resilience is not what happens to you. It's how you react to, respond to, and recover from what happens to you."**  — *Jeffrey Gitomer*
 <!--QUOTE_END-->
