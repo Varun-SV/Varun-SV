@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Resilience is not what happens to you. It's how you react to, respond to, and recover from what happens to you."**  — *Jeffrey Gitomer*
+**"Friendship takes time and energy if it's going to work."**  — *Betty White*
 <!--QUOTE_END-->
