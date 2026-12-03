@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Friendship takes time and energy if it's going to work."**  — *Betty White*
+**"There is no greatness where there is not simplicity, goodness, and truth."**  — *Leo Tolstoy*
 <!--QUOTE_END-->
