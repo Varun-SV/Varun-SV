@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"There is no greatness where there is not simplicity, goodness, and truth."**  — *Leo Tolstoy*
+**"Every hour of every day is an unspeakably perfect miracle."**  — *Walt Whitman*
 <!--QUOTE_END-->
