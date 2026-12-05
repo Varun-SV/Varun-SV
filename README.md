@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Every hour of every day is an unspeakably perfect miracle."**  — *Walt Whitman*
+**"We can have more than we've got because we can become more than we are."**  — *Jim Rohn*
 <!--QUOTE_END-->
