@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"We can have more than we've got because we can become more than we are."**  — *Jim Rohn*
+**"I am who I am today because of the choices I made yesterday."**  — *Eleanor Roosevelt*
 <!--QUOTE_END-->
