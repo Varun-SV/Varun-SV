@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"I am who I am today because of the choices I made yesterday."**  — *Eleanor Roosevelt*
+**"Adversity is the tempering of one's mettle. Without it, we cannot know any true meaning in our accomplishments."**  — *Ming-Dao Deng*
 <!--QUOTE_END-->
