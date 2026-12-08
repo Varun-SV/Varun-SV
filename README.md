@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Adversity is the tempering of one's mettle. Without it, we cannot know any true meaning in our accomplishments."**  — *Ming-Dao Deng*
+**"Don't let the noise of others' opinions drown out your own inner voice."**  — *Steve Jobs*
 <!--QUOTE_END-->
