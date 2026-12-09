@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Don't let the noise of others' opinions drown out your own inner voice."**  — *Steve Jobs*
+**"If you try, you might get exactly what you want. If you don't, you don't."**  — *Unknown*
 <!--QUOTE_END-->
