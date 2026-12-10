@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"If you try, you might get exactly what you want. If you don't, you don't."**  — *Unknown*
+**"Attitude, not aptitude, determines altitude."**  — *Zig Ziglar*
 <!--QUOTE_END-->
