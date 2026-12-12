@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"If you get up one more time than you fall, you will make it through."**  — *Chinese Proverb*
+**"Great minds discuss ideas. Average minds discuss events. Small minds discuss people."**  — *Eleanor Roosevelt*
 <!--QUOTE_END-->
