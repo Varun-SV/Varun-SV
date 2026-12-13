@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Great minds discuss ideas. Average minds discuss events. Small minds discuss people."**  — *Eleanor Roosevelt*
+**"Life is about accepting the challenges along the way, choosing to keep moving forward, and savoring the journey."**  — *Roy T. Bennett*
 <!--QUOTE_END-->
