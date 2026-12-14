@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Life is about accepting the challenges along the way, choosing to keep moving forward, and savoring the journey."**  — *Roy T. Bennett*
+**"What kills the creative force is not age or lack of talent, but our own spirit, our own attitude."**  — *Robert Greene*
 <!--QUOTE_END-->
