@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"What kills the creative force is not age or lack of talent, but our own spirit, our own attitude."**  — *Robert Greene*
+**"When you're the only sane person, you look like the only insane person."**  — *Criss Jami*
 <!--QUOTE_END-->
