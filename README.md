@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"When you're the only sane person, you look like the only insane person."**  — *Criss Jami*
+**"Anyone who has ever made anything of importance was disciplined."**  — *Andrew Hendrixson*
 <!--QUOTE_END-->
