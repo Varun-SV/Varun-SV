@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Anyone who has ever made anything of importance was disciplined."**  — *Andrew Hendrixson*
+**"It all depends on what you choose to believe."**  — *Spencer Johnson*
 <!--QUOTE_END-->
