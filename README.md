@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"It all depends on what you choose to believe."**  — *Spencer Johnson*
+**"Some men see things as they are and ask why. Others dream things that never were and ask why not."**  — *George Bernard Shaw*
 <!--QUOTE_END-->
