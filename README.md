@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Some men see things as they are and ask why. Others dream things that never were and ask why not."**  — *George Bernard Shaw*
+**"We are born from a quiet sleep, and we die to a calm awakening"**  — *Zhuangzi*
 <!--QUOTE_END-->
