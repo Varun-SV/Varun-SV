@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"We are born from a quiet sleep, and we die to a calm awakening"**  — *Zhuangzi*
+**"Our thoughts are highly influenced by the people around us and everything we read, see, and do."**  — *Jeff Booth*
 <!--QUOTE_END-->
