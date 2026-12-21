@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Our thoughts are highly influenced by the people around us and everything we read, see, and do."**  — *Jeff Booth*
+**"Treat every moment as your last. It is not preparation for something else."**  — *Shunryu Suzuki*
 <!--QUOTE_END-->
