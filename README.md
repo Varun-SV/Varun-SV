@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Treat every moment as your last. It is not preparation for something else."**  — *Shunryu Suzuki*
+**"Change yourself and you have done your part in changing the world."**  — *Paramahansa Yogananda*
 <!--QUOTE_END-->
