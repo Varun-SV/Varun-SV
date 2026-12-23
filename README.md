@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Change yourself and you have done your part in changing the world."**  — *Paramahansa Yogananda*
+**"Only he who has no use for the empire is fit to be entrusted with it."**  — *Zhuangzi*
 <!--QUOTE_END-->
