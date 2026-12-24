@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Only he who has no use for the empire is fit to be entrusted with it."**  — *Zhuangzi*
+**"A hut full of laughter is richer than a palace full of sadness."**  — *Zen Proverb*
 <!--QUOTE_END-->
