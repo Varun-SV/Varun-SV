@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"A hut full of laughter is richer than a palace full of sadness."**  — *Zen Proverb*
+**"May you live all the days of your life."**  — *Jonathan Swift*
 <!--QUOTE_END-->
