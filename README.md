@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"May you live all the days of your life."**  — *Jonathan Swift*
+**"It takes half your life before you discover life is a do-it-yourself project."**  — *Napoleon Hill*
 <!--QUOTE_END-->
