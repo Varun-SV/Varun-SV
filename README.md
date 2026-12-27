@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"It takes half your life before you discover life is a do-it-yourself project."**  — *Napoleon Hill*
+**"If you do not get the chills when you set your goal you're not setting big enough goals."**  — *Bob Proctor*
 <!--QUOTE_END-->
