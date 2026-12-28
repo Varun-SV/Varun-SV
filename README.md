@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"If you do not get the chills when you set your goal you're not setting big enough goals."**  — *Bob Proctor*
+**"I no doubt deserved my enemies, but I don't believe I deserved my friends."**  — *Walt Whitman*
 <!--QUOTE_END-->
