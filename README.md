@@ -38,7 +38,7 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 |---------|-------------|-------|
 | [Cascade-AI](https://varun-sv.github.io/Cascade-AI/) | Multi-tier AI orchestration CLI — built for developers who think in systems | TypeScript |
 | [Orion](https://github.com/Varun-SV/Orion) | Jellyfin media organiser with automated library management | Python |
-| [PRISM](https://github.com/Varun-SV/PRISM) | Parallel Runtime for ISA-agnostic Serial-to-GPU Migration | C / Systems |
+| [EviCortex](https://github.com/Varun-SV/EviCortex) | Research memory kernel that lets AI assistants cite sources and track changing facts | Python |
 | [SociAuctor](#) | Auction platform bridging artists and charitable causes | Full-stack |
 
 ---
