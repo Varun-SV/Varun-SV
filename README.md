@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"I no doubt deserved my enemies, but I don't believe I deserved my friends."**  — *Walt Whitman*
+**"When the root is strong, the fruit is sweet."**  — *Bob Marley*
 <!--QUOTE_END-->
