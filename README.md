@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"When the root is strong, the fruit is sweet."**  — *Bob Marley*
+**"Difficulties strengthen the mind, as labor does the body."**  — *Seneca*
 <!--QUOTE_END-->
