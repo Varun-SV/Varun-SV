@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Difficulties strengthen the mind, as labor does the body."**  — *Seneca*
+**"Do not follow the ideas of others, but learn to listen to the voice within yourself."**  — *Dogen*
 <!--QUOTE_END-->
