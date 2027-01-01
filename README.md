@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Do not follow the ideas of others, but learn to listen to the voice within yourself."**  — *Dogen*
+**"Time goes from present to past."**  — *Shunryu Suzuki*
 <!--QUOTE_END-->
