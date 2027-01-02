@@ -58,5 +58,5 @@ Currently exploring GPU-accelerated runtimes and scalable AI workflows.
 ## Daily Motivation
 
 <!--QUOTE_START-->
-**"Time goes from present to past."**  — *Shunryu Suzuki*
+**"We build too many walls and not enough bridges."**  — *Isaac Newton*
 <!--QUOTE_END-->
